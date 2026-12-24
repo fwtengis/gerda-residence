@@ -190,6 +190,8 @@ body:has(#app[data-state=unit]) .top>.btn,body:has(#app[data-state=room]) .top>.
 @media(max-height:560px) and (orientation:landscape){#tod{height:150px;margin-top:-64px}}
 </style>
 <style>
+/* phone glass: tinted, without a live blur over the moving picture */
+@media(max-width:700px){#app .gl,.top.gl::after,.top.solid,.nav.gl,#rail,#roomTabs,.back{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}#app .gl,.nav.gl{--gl-tint:rgba(22,50,43,.74)!important}.top.gl::after{--gl-tint:rgba(22,50,43,.62)}#app .panel.gl,#app #floorCard.gl,.nav.gl{--gl-tint:rgba(18,44,37,.9)!important}#app .sheen::after{animation:none!important}}
 #app{background:#0f2a24}#app .stage canvas{touch-action:pan-y}
 </style>
 <section id="app" data-state="tower" aria-label="Gerda Residence 3D">
@@ -482,7 +484,7 @@ document.getElementById('sms').href='sms:89038203?&body='+encodeURIComponent('С
 }
 </script>
 <script src="three.min.js"></script>
-<script src="gerda3d.js"></script>
+<script src="gerda3d.js?v=24"></script>
 <script>
 /* glass: pointer-follow light + sliding selection pill */
 (()=>{const set=(e)=>{const el=e.target.closest&&e.target.closest('.gl');if(!el)return;const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')};
