@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Gerda Residence · A7 блок</title>
+<meta property="og:title" content="Gerda Residence · A7 блок"><meta property="og:description" content="Давхраа сонгоод байраа 360° үзээрэй."><meta property="og:type" content="website"><meta property="og:url" content="https://fwtengis.github.io/gerda-residence/"><meta property="og:image" content="https://fwtengis.github.io/gerda-residence/img/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0c1b17"><link rel="icon" type="image/png" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
+<meta name="description" content="Gerda Residence A7 блок: давхраа сонгоод байраа 360° үзээрэй.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: тайван, тансаг, итгэл төрүүлэх — борлуулалтын төвийн кино танилцуулга
+   IDEA: кино шиг бүлгүүд — барилга, байр, өрөөнүүд; дүрс бүтэн дэлгэцээр, үг цөөн
+   PICTURE: бүтэн дэлгэцийн 3D (дараа нь Higgsfield клипээр солигдоно), дрон бичлэг, загварын байр
+   COLOUR and TYPE: брэндийн шөнийн хар хөх + алтлаг; бүх текст Manrope, тоо жигд
+   LAYOUT: бэхэлсэн бүлгүүд, доод зүүнд гарчиг, баруунд мэдээллийн самбар; утсанд доор */
+:root{color-scheme:dark;--gold3:#f0d59b;--bg:#0c1b17;--bg2:#132822;--ink:#f4efe4;--mute:#a9b7af;--line:#ffffff1f;--gold:#dcbb76;--gold2:#b98f47;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;font-variant-numeric:lining-nums tabular-nums;overflow-x:clip}
+::selection{background:var(--gold);color:#1a140a}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:0;font:600 15px Manrope,sans-serif;text-decoration:none;cursor:pointer;background:linear-gradient(135deg,#f0d59b,var(--gold2));color:#1a140a;transition:transform .2s var(--ease),filter .2s}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:scale(.97)}
+.btn.ghost{background:#0c1b1780;color:var(--ink);border:1px solid #ffffff45;backdrop-filter:blur(8px)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.band{position:relative;z-index:2;background:var(--bg);padding:clamp(56px,8vw,120px) max(5vw,18px)}
+.wrap{max-width:1200px;margin:0 auto}
+.lede{color:var(--mute);max-width:60ch;margin:14px 0 0}
+.note{font-size:13px;color:var(--mute)}
+h2.t{font-size:clamp(32px,4.4vw,54px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.light{--bg:#f5f0e6;--bg2:#efe8db;--ink:#17302a;--mute:#5d6e66;--line:#17302a22;--gold:#9b7433;color:var(--ink)}
+.light .btn.ghost{background:transparent;color:var(--ink);border-color:#17302a40}
+
+/* ===== Liquid glass UI (v10) ===== */
+:root{--gl-bg:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.05) 55%,rgba(255,255,255,.09));--gl-tint:rgba(10,30,25,.46);--gl-line:rgba(255,255,255,.24);--gl-blur:blur(22px) saturate(175%) brightness(1.04);--spring:cubic-bezier(.34,1.36,.5,1)}
+.gl{position:relative;isolation:isolate;background:var(--gl-bg),var(--gl-tint)!important;-webkit-backdrop-filter:var(--gl-blur)!important;backdrop-filter:var(--gl-blur)!important;border:1px solid var(--gl-line)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -1px 0 rgba(255,255,255,.06),inset 0 0 22px rgba(255,255,255,.05),0 18px 50px rgba(4,14,11,.28)!important}
+.gl::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(260px circle at var(--mx,30%) var(--my,0%),rgba(255,255,255,.22),transparent 62%);opacity:var(--glo,.55);transition:opacity .4s}
+.gl.sheen::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.13) 48%,rgba(255,255,255,.02) 56%,transparent 66%);background-size:260% 100%;animation:sheen 9s ease-in-out infinite}
+@keyframes sheen{0%,62%{background-position:130% 0}100%{background-position:-130% 0}}
+.gl:hover{--glo:1}
+.top.gl{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:none!important}
+.top.gl::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-2;pointer-events:none;background:var(--gl-bg),var(--gl-tint);-webkit-backdrop-filter:var(--gl-blur);backdrop-filter:var(--gl-blur);transition:background .4s}
+.top.gl.solid{--gl-tint:rgba(10,30,25,.72)}
+.top .logo img{filter:brightness(1.35) saturate(1.15) drop-shadow(0 1px 3px rgba(4,14,11,.55))}
+@media(min-width:861px){.nav.gl{background:none!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.nav.gl::before{display:none}}
+#app .gl{--mute:#cfd9d3}.top.gl{--gl-tint:rgba(10,30,25,.5)}.nav.gl{--gl-tint:rgba(10,30,25,.66)}#roomTabs.gl,.crumb.gl,.back.gl{--gl-tint:rgba(10,30,25,.55)}#roomTabs button{color:#e3ebe6!important}#roomTabs button[aria-current=true]{color:#10221d!important}.panel.gl,#floorCard.gl{--gl-tint:rgba(10,30,25,.52)}
+@keyframes glassIn{from{opacity:0;translate:0 10px;scale:.96}}
+/* header becomes a floating glass capsule */
+.top{inset:10px max(2vw,10px) auto!important;padding:8px 8px 8px 18px!important;border-radius:999px;background:transparent;transition:background .4s,box-shadow .4s,transform .5s var(--spring)}
+.top .logo img{height:40px}
+.top.gl{animation:glassIn .7s var(--spring) backwards}
+.top .btn{min-height:42px}
+.nav a{transition:color .25s}
+.menu.gl{display:none}
+@media(max-width:860px){.menu.gl{display:inline-grid}.top{padding:6px 6px 6px 14px!important}.nav.gl{top:76px;border-radius:22px;animation:glassIn .45s var(--spring) backwards}}
+/* app widgets */
+#rail.gl{border-radius:20px;padding:6px}
+#rail button,#roomTabs button{position:relative;z-index:1;background:transparent!important;transition:color .35s}
+#rail button:hover{color:var(--ink)}
+#rail button[aria-current=true],#roomTabs button[aria-current=true]{color:#10221d!important}
+.pill{position:absolute;z-index:0;left:0;top:0;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(240,232,214,.9));box-shadow:0 6px 18px rgba(0,0,0,.18),inset 0 1px 0 #fff;transition:transform .55s var(--spring),width .55s var(--spring),height .55s var(--spring),opacity .3s;pointer-events:none;opacity:0}
+#rail .pill{border-radius:10px}
+.has-pill .pill{opacity:1}
+#floorCard.gl{border-radius:22px;animation:glassIn .5s var(--spring) backwards}
+#floorCard button{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.14)!important;transition:transform .35s var(--spring),background .25s,border-color .25s}
+#floorCard button:hover{background:rgba(255,255,255,.14)!important;border-color:rgba(240,213,155,.6)!important;transform:translateY(-2px)}
+#floorCard button:active,#roomList button:active,.back:active,#roomTabs button:active{transform:scale(.96)}
+.panel.gl{border-radius:26px}
+#app[data-state=unit] .panel.gl{animation:glassIn .6s var(--spring) backwards}
+#roomList button{transition:color .25s,padding .35s var(--spring),transform .3s var(--spring)}
+@media(max-width:760px){#roomList button{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.16)!important}}
+#roomTabs.gl{border-radius:999px;padding:5px}
+.back.gl{transition:transform .35s var(--spring)}
+.back.gl:hover{transform:translateX(-2px)}
+.crumb.gl{text-shadow:none;padding:8px 14px}
+#app[data-state=room] #roomTabs.gl,#app[data-state=room] .back.gl,#app[data-state=room] .crumb.gl{animation:glassIn .55s var(--spring) backwards}
+#app[data-state=room] .back.gl{animation-delay:.05s}#app[data-state=room] .crumb.gl{animation-delay:.1s}#app[data-state=room] #roomTabs.gl{animation-delay:.15s}
+.btn.ghost.gl{color:var(--ink)}
+.light .gl{--gl-tint:rgba(255,255,255,.35);--gl-line:rgba(23,48,42,.14)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.gl{--gl-tint:rgba(16,36,30,.92)}}
+@media (prefers-reduced-motion:reduce){.gl.sheen::after{display:none}.pill{transition:none}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;gap:20px;padding:12px max(4vw,16px);background:linear-gradient(#0c1b17cc,#0c1b1700);transition:background .3s}
+.top.solid{background:#0c1b17f2;backdrop-filter:blur(10px)}
+.top .logo img{height:46px;display:block}
+.nav{display:flex;gap:4px;margin:0 auto}
+.nav a{position:relative;padding:10px 12px;font-size:14px;font-weight:500;color:#ece6d9cc;text-decoration:none;border-radius:999px;transition:color .2s}
+.nav a:hover,.nav a[aria-current=true]{color:var(--ink)}
+.nav a[aria-current=true]::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:1px;background:var(--gold)}
+.top .btn{min-height:40px;padding:0 18px;font-size:14px}
+body:has(#app[data-state=unit]) .top>.btn,body:has(#app[data-state=room]) .top>.btn,body:has(#app[data-state=moving]) .top>.btn{display:none}
+.menu{display:none;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:#0c1b1780;color:var(--ink);cursor:pointer}
+@media(max-width:860px){.nav{display:none;position:fixed;top:70px;left:12px;right:12px;flex-direction:column;background:#11241ff5;border:1px solid var(--line);border-radius:18px;padding:8px}.nav.open{display:flex}.nav a{padding:14px 16px;font-size:16px}.nav a[aria-current=true]::after{display:none}.menu{display:inline-grid;place-items:center;margin-left:auto}.top .btn{display:none}}
+</style>
+<header class="top gl" id="top">
+  <a class="logo" href="#app" aria-label="Gerda Residence"><img src="img/logo.png" alt="Gerda Residence"></a>
+  <nav class="nav gl" id="nav" aria-label="Үндсэн цэс">
+    <a href="#app" data-home aria-current="true">Барилга</a><a href="#app" data-open="p2">2 өрөө</a><a href="#app" data-open="p3">3 өрөө</a><a href="#plans">План</a><a href="#showunit">Загварын байр</a><a href="#quality">Чанар</a><a href="#price">Үнэ</a><a href="#contact" class="m">Холбоо барих</a>
+  </nav>
+  <a class="btn" href="#contact">Үзлэгт бүртгүүлэх</a>
+  <button class="menu gl" id="menuBtn" type="button" aria-label="Цэс" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 5h14M2 9h14M2 13h14"/></svg></button>
+</header>
+
+<style>
+#app{position:relative;height:100vh;height:100svh;min-height:520px;overflow:hidden;background:#10221d;z-index:1}
+#app .stage{position:absolute;inset:0}
+#cv3d{position:absolute;inset:0;width:100%!important;height:100%!important;display:block;touch-action:pan-y;cursor:grab}
+#app[data-state=room] #cv3d{touch-action:none}
+#app video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s var(--ease);pointer-events:none}
+#app video.on{opacity:1}
+#veil{position:absolute;inset:0;background:#10221d;opacity:0;transition:opacity .38s var(--ease);pointer-events:none}
+#load3d{position:absolute;inset:0;z-index:1;background:#8a97a0 center/cover no-repeat url(img/start.webp);transition:opacity .7s}#load3d i{position:absolute;left:50%;bottom:26%;width:180px;margin-left:-90px;height:3px;border-radius:3px;overflow:hidden;background:rgba(255,255,255,.35)}#load3d i::after{content:'';position:absolute;inset:0;width:40%;border-radius:3px;background:#fff;animation:ldm 1.2s ease-in-out infinite}@keyframes ldm{from{transform:translateX(-110%)}to{transform:translateX(280%)}}
+#app.no3d{background:center/cover no-repeat url(img/hero.webp)}
+.ui{position:absolute;inset:0;pointer-events:none}
+.ui>*{pointer-events:auto}
+.layer{opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility 0s .45s}
+#app[data-state=tower] .l-tower,#app[data-state=unit] .l-unit,#app[data-state=room] .l-room{opacity:1;visibility:visible;transition:opacity .6s var(--ease) .15s,visibility 0s}
+.hero-t{position:absolute;left:max(5vw,18px);bottom:clamp(36px,9vh,90px);max-width:560px;pointer-events:none;text-shadow:0 2px 24px #0008}
+.hero-t h1{font-size:clamp(36px,5.6vw,72px)}
+.hero-t p{margin:12px 0 0;color:#e9e3d8d9;font-size:clamp(15px,1.4vw,18px)}
+#rail{position:absolute;right:max(3vw,12px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:2px;background:#11241fb3;border:1px solid var(--line);border-radius:16px;padding:6px;backdrop-filter:blur(8px)}
+#rail button{width:40px;height:26px;border:0;border-radius:8px;background:transparent;color:var(--mute);font:600 13px Manrope,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+#rail button:hover,#rail button[aria-current=true]{background:var(--ink);color:#11241f}
+#floorCard{position:absolute;width:280px;background:#11241ff2;border:1px solid #dcbb7640;border-radius:16px;padding:16px;box-shadow:0 20px 50px #0008;animation:pop .35s var(--ease)}
+#floorCard[hidden]{display:none}
+@keyframes pop{from{opacity:0;transform:translateY(6px) scale(.98)}}
+#floorCard .f{font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--gold)}
+#floorCard h3{font-size:20px;margin:2px 0 12px}
+#floorCard button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:46px;margin-top:6px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:#0c1b17;color:var(--ink);font:600 14px Manrope,sans-serif;cursor:pointer;transition:border-color .2s,background .2s}
+#floorCard button:hover{border-color:var(--gold);background:#1a332c}
+#floorCard button span{color:var(--mute);font-weight:500}
+.panel{position:absolute;right:max(3vw,14px);top:50%;transform:translateY(-50%);width:min(340px,92vw);max-height:calc(100% - 120px);overflow:auto;background:#11241ff2;border:1px solid #dcbb7633;border-radius:20px;padding:20px;box-shadow:0 24px 60px #0007}
+.panel .f{font-size:13px;font-weight:500;color:var(--mute);margin:0}
+.panel h2{font-size:34px;font-weight:700;letter-spacing:-.02em;color:#fff;margin-top:4px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0;padding:14px 0;border-block:1px solid var(--line)}
+.stats b{display:block;font-size:28px;font-weight:700;line-height:1.1;color:var(--gold3)}.stats span{display:block;font-size:13px;color:var(--mute);margin-top:4px}.stats [hidden]{display:none!important}.stats b span{display:inline;font-size:inherit;color:inherit;margin:0}
+.panel .pr{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 10px}.panel .pr span{font-size:13px;color:var(--mute)}.panel .pr b{font-size:22px;font-weight:700;color:var(--ink)}
+.panel p{color:var(--mute);font-size:14px;margin:8px 0 14px}
+#roomList{list-style:none;margin:0 0 16px;padding:0}
+#roomList button{display:flex;font-size:15px!important;justify-content:space-between;align-items:center;width:100%;min-height:44px;padding:0 4px;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px Manrope,sans-serif;cursor:pointer;transition:color .2s,padding .25s var(--ease)}
+#roomList button:hover{color:var(--gold);padding-left:8px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:#0c1b17;border-radius:999px;padding:4px;margin-bottom:16px}
+.seg button{min-height:38px;border:0;border-radius:999px;background:transparent;color:var(--mute);font:600 14px Manrope,sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.seg button[aria-pressed=true]{background:var(--ink);color:#11241f}
+.panel .actions{margin-top:0}.panel .btn{flex:1;min-height:44px;padding:0 14px;font-size:14px}
+.crumb{position:absolute;left:max(4vw,16px);bottom:24px;font-size:13px;font-weight:600;color:#f4efe4;background:#11241fb3;padding:6px 12px;border-radius:999px;text-shadow:0 1px 12px #000a}
+#roomTabs{position:absolute;right:max(3vw,12px);bottom:16px;display:flex;gap:4px;max-width:calc(100% - 24px);overflow-x:auto;scrollbar-width:none;background:#11241fd9;border:1px solid var(--line);border-radius:999px;padding:4px;backdrop-filter:blur(8px)}
+#roomTabs button{flex:none;white-space:nowrap;min-height:40px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:var(--mute);font:600 13px Manrope,sans-serif;cursor:pointer;transition:background .3s var(--ease),color .3s}
+#roomTabs button[aria-current=true]{background:var(--ink);color:#11241f}
+.back{position:absolute;left:max(4vw,16px);top:84px;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #ffffff40;background:#11241fb3;color:var(--ink);font:600 13px Manrope,sans-serif;cursor:pointer;backdrop-filter:blur(8px)}
+@media(max-width:700px){
+ #floorCard{left:12px!important;right:12px;bottom:12px;top:auto!important;width:auto}
+ #rail{top:auto;bottom:auto;top:96px;transform:none;flex-direction:column;max-height:calc(100% - 330px);overflow:auto}
+ .hero-t{bottom:24px;right:70px}
+ .panel{top:auto;bottom:12px;right:12px;left:12px;width:auto;transform:none;padding:14px;max-height:52%}
+ .panel h2{font-size:28px}.stats{margin:10px 0;padding:10px 0}.stats b{font-size:24px}.panel .pr b{font-size:20px}.panel p{display:none}
+ #roomList{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}#roomList li{flex:none}#roomList button{border:1px solid var(--line);border-radius:999px;padding:0 12px;min-height:38px;font-size:13px}#roomList svg{display:none}
+ .crumb{bottom:72px}#roomTabs{left:12px;right:12px}
+}
+</style>
+<style>
+/* one day on a slim slider: night, sunrise, noon, sunset, night */
+#tod{position:absolute;left:max(4vw,16px);top:50%;width:42px;height:240px;margin-top:-120px;border-radius:21px;overflow:hidden;touch-action:none;cursor:ns-resize;user-select:none;-webkit-user-select:none;opacity:0;visibility:hidden;pointer-events:none;transform-origin:50% 50%;transform:scale(var(--sx,1),var(--sy,1));transition:opacity .45s var(--ease),visibility 0s .45s,transform .5s var(--spring)}
+#app[data-state=tower] #tod,#app[data-state=room] #tod{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .6s var(--ease) .15s,visibility 0s,transform .5s var(--spring)}
+#tod.drag{transition:opacity .3s,transform .08s linear}
+#tod .tf{position:absolute;left:0;right:0;bottom:0;height:100%;transform-origin:50% 100%;transform:scaleY(var(--v,.72));background:rgba(255,252,244,.9)}
+#tod svg{position:absolute;left:50%;bottom:11px;width:24px;height:24px;margin-left:-12px;color:color-mix(in srgb,#1b2b26 calc(var(--on,1)*100%),#fff)}
+#todRays{transform-origin:16px 16px}
+#wait{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:14px 20px;border-radius:999px;font-size:15px;font-weight:600;color:#fff;opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s;pointer-events:none}
+#wait[data-n="1"],#wait[data-n="2"]{opacity:1;visibility:visible;transition:opacity .3s .15s}
+@media(min-width:761px) and (orientation:portrait){#app .panel{top:auto;bottom:30px;right:30px;transform:none;max-height:48%}}
+#wait b{font-weight:600;display:none}#wait[data-n="1"] b:first-child,#wait[data-n="2"] b:last-child{display:inline}
+#flip{position:absolute;left:0;top:0;width:0;height:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s var(--ease),visibility 0s .35s}
+#flip.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .45s var(--ease)}
+#flip button{position:absolute!important;left:-28px;top:-28px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;cursor:pointer;transition:transform .35s var(--spring)}
+#flip button:active{transform:scale(.92)}#flip button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* outside the building on tablets and computers: a horizontal bar at the bottom, moon left, sun right */
+@media(min-width:761px){#app #tod.h{left:50%;right:auto;top:auto;bottom:26px;margin:0 0 0 -140px;width:280px;height:30px;border-radius:15px;cursor:ew-resize}
+#tod.h .tf{transform-origin:0 50%;transform:scaleX(var(--v,.72))}#tod.h svg{left:9px;bottom:5px;width:18px;height:18px;margin-left:0}}
+#tod:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:760px),(orientation:portrait){#tod{left:14px;top:146px;margin-top:0;width:38px;height:226px;border-radius:19px}}
+@media(max-height:560px) and (orientation:landscape){#tod{height:150px;margin-top:-64px}}
+</style>
+<style>
+#app{background:#0f2a24}#app .stage canvas{touch-action:pan-y}
+</style>
+<section id="app" data-state="tower" aria-label="Gerda Residence 3D">
+  <div class="stage"><video id="loop" muted loop playsinline></video><video id="clip" muted playsinline></video></div>
+  <div id="veil"></div>
+  <div id="load3d" role="status" aria-label="3D ачаалж байна"><i></i></div>
+  <div class="ui">
+    <div class="layer l-tower">
+      <div id="rail" class="gl sheen" aria-label="Давхар сонгох"></div>
+    </div>
+    <div id="floorCard" class="gl sheen" hidden>
+      <div class="f">Gerda Residence · A7 блок</div>
+      <h3 id="cFloor">9-р давхар</h3>
+      <button type="button" data-go="p2">2 өрөө<span>57,91 м²</span></button>
+      <button type="button" data-go="p3">3 өрөө<span>78,37 м²</span></button>
+    </div>
+    <div class="layer l-unit">
+      <aside class="panel gl sheen" aria-live="polite">
+        <div class="f" id="uFloor">9-р давхар · A7 блок</div>
+        <h2 id="uName">2 өрөө</h2>
+        <div class="stats"><div><b><span id="uArea">57,91</span> м²</b><span>Талбай</span></div><div><b id="uBath">1</b><span>Ариун цэврийн өрөө</span></div><span id="uRooms" hidden>2</span></div>
+        <div class="pr"><span>Үнэ</span><b id="uPrice">239,9 сая₮</b></div>
+        <ul id="roomList"></ul>
+        <div class="actions"><button type="button" class="btn ghost" data-back="tower">Барилга руу</button></div>
+      </aside>
+    </div>
+    <div id="flip"><button type="button" class="gl" aria-label="Өрөөний эсрэг талаас харах"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h14l-3.5-3.5M20 15H6l3.5 3.5"/></svg></button></div>
+    <div id="tod" class="gl" role="slider" tabindex="0" aria-label="Цаг, нарны байрлал" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">
+      <span class="tf"></span>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><defs><mask id="todM"><rect width="32" height="32" fill="#fff"/><circle id="todCut" cx="30" cy="4" r="7.5" fill="#000"/></mask></defs><circle id="todDisc" cx="16" cy="16" r="6" fill="currentColor" mask="url(#todM)"/><g id="todRays" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M16 3v3M16 26v3M3 16h3M26 16h3M6.8 6.8l2.1 2.1M23.1 23.1l2.1 2.1M6.8 25.2l2.1-2.1M23.1 8.9l2.1-2.1"/></g></svg>
+    </div>
+    <div id="wait" class="gl" data-n="0" role="status"><b>Байрыг нээж байна…</b><b>Ачаалж чадсангүй. Дахин дарна уу.</b></div>
+    <div class="layer l-room">
+      <button type="button" class="back gl" data-back="unit"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 3L5 8l5 5"/></svg>Байр</button>
+      <div class="crumb gl" id="crumb"></div>
+      <nav id="roomTabs" class="gl sheen" aria-label="Өрөө"></nav>
+    </div>
+  </div>
+</section>
+
+<style>
+/* ===== v11: one screen; every section is a glass sheet over the building ===== */
+:root{--t1:clamp(34px,4.6vw,56px);--t2:clamp(23px,2.2vw,30px);--t3:18px;--t4:16px;--soft:#d3ded7}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{position:fixed;inset:0;font-weight:500}
+#app{height:100%;min-height:0;transition:transform .7s var(--ease)}
+#cv3d{touch-action:none}
+body.sheet-on #app{transform:scale(1.05)}
+#frost{position:fixed;inset:0;z-index:20;pointer-events:none;opacity:0;transition:opacity .5s var(--ease);background:linear-gradient(160deg,rgba(18,52,45,.62),rgba(9,26,22,.78));-webkit-backdrop-filter:blur(26px) saturate(165%);backdrop-filter:blur(26px) saturate(165%)}
+body.sheet-on #frost{opacity:1;pointer-events:auto}
+.sheet{position:fixed;inset:0;z-index:21;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;visibility:hidden;opacity:0;transform:translateY(36px);transition:opacity .3s,transform .5s var(--ease),visibility 0s .4s;padding:100px max(5vw,18px) 56px;-webkit-mask:linear-gradient(transparent 62px,#000 100px);mask:linear-gradient(transparent 62px,#000 100px)}
+.sheet.on{visibility:visible;opacity:1;transform:none;transition:opacity .45s .08s,transform .7s var(--ease) .05s,visibility 0s}
+.sheet:focus{outline:none}
+.wrap{max-width:1160px}
+.sheet .home{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;margin:0 0 16px;border-radius:999px;color:var(--ink);font:700 var(--t4) Manrope,sans-serif;cursor:pointer}
+.sheet h2.t{font-size:var(--t1);font-weight:800;letter-spacing:-.012em;line-height:1.1;margin:0 0 24px}
+.sheet h3{font-size:var(--t2);font-weight:700;letter-spacing:-.005em;line-height:1.2}
+.sheet p{font-size:var(--t3);line-height:1.55;margin:8px 0 0;color:var(--soft);text-wrap:pretty}
+.sheet .btn{min-height:52px;padding:0 24px;font-size:var(--t3);font-weight:700}
+.sheet .btn.ghost{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);backdrop-filter:none;color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+/* glass card: the frost layer already blurs, so cards stay light on phones */
+.gc{position:relative;border-radius:26px;padding:22px;overflow:hidden;background:linear-gradient(140deg,rgba(255,255,255,.17),rgba(255,255,255,.055) 55%,rgba(255,255,255,.1));border:1px solid rgba(255,255,255,.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.34),0 18px 44px rgba(4,14,11,.22)}
+.gc::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.1) 48%,transparent 60%);background-size:260% 100%;animation:sheen 9s ease-in-out infinite}
+.gc>:not(.pill){position:relative}
+.gc .media{display:block;width:calc(100% + 28px);margin:-8px -14px 18px;border-radius:18px;object-fit:cover}
+.sheet.on .r{animation:rise .75s var(--ease) backwards;animation-delay:calc(var(--i,0)*70ms + .1s)}
+@keyframes rise{from{opacity:0;translate:0 26px;scale:.975}}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:start}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.tabs{position:relative;display:inline-flex;gap:4px;padding:5px;border-radius:999px;margin:0 0 18px;max-width:100%;overflow:visible}
+.tabs button{position:relative;z-index:1;min-height:46px;padding:0 20px;border:0;border-radius:999px;background:transparent;color:var(--ink);font:700 var(--t4) Manrope,sans-serif;cursor:pointer;transition:color .35s;white-space:nowrap}
+.tabs button[aria-current=true]{color:#10221d}
+.planimg{padding:10px;background:#fff}.planimg::before{display:none}.planimg img{display:block;width:100%;height:auto;border-radius:16px}
+.gold{color:var(--gold3)}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:var(--t3)}
+td{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.15);line-height:1.35}tr:last-child td{border-bottom:0}
+td:first-child{color:var(--soft);width:3.2em}td:last-child{text-align:right;white-space:nowrap;font-weight:700}
+.geo{padding:0}.geo canvas{display:block;width:100%;aspect-ratio:2.16;border-radius:inherit}
+.steps{display:flex;gap:8px;margin:0 0 16px}.steps button{flex:1;height:32px;border:0;background:none;padding:0;cursor:pointer;display:grid;align-items:center}
+.steps i{display:block;height:5px;border-radius:9px;background:rgba(255,255,255,.24);transition:background .4s}.steps button[aria-current=true] i{background:var(--gold3)}
+.geocap{margin-top:18px;display:grid;grid-template-columns:1fr auto;column-gap:18px;align-items:end}.geocap .steps{grid-column:1/-1}
+#capBox{transition:opacity .25s,translate .4s var(--ease);min-height:104px}#capBox.swap{opacity:0;translate:0 10px}
+.next{width:56px;height:56px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:min(84%,460px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:18px max(-5vw,-18px) 0;padding:0 max(5vw,18px)}
+.gal figure{margin:0;padding:8px 8px 16px;scroll-snap-align:center}.gal img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:18px;display:block}
+.film{padding:8px!important}.film .media{width:100%;margin:0;aspect-ratio:16/9;border-radius:18px}.rg{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}.rg figure{margin:0;padding:8px 8px 16px}.rg img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px;display:block}.rg figcaption{font-size:var(--t3);font-weight:700;padding:14px 10px 0;line-height:1.3}@media(max-width:760px){.rg{grid-template-columns:1fr}}
+.gal figcaption{font-size:var(--t3);font-weight:700;padding:14px 10px 0;line-height:1.3}
+.sheet label,.fl{display:block;font-size:var(--t4);font-weight:600;color:var(--soft);margin:22px 0 10px}.sheet .gc>label:first-child{margin-top:0}
+.sheet select{width:100%;min-height:54px;border-radius:16px;border:1px solid rgba(255,255,255,.26);background:rgba(12,34,29,.6);color:var(--ink);font:700 var(--t3) Manrope,sans-serif;padding:0 14px}
+.opts{display:grid;gap:10px}
+.opts label{display:flex;gap:12px;align-items:flex-start;margin:0;padding:15px 16px;border:1px solid rgba(255,255,255,.18);border-radius:16px;background:rgba(255,255,255,.05);color:var(--ink);cursor:pointer;font-size:var(--t3);line-height:1.4;transition:border-color .25s,background .25s}
+.opts label b{display:block;font-weight:700;color:var(--gold3)}
+.opts label:has(input:checked){border-color:var(--gold3);background:rgba(240,213,155,.15)}
+.opts input{accent-color:var(--gold);margin:5px 0 0;width:18px;height:18px;flex:none}
+input[type=range]{width:100%;accent-color:var(--gold);height:36px}
+.big{font-size:var(--t1);font-weight:800;letter-spacing:-.015em;line-height:1.1;color:var(--gold3);margin:4px 0 12px}
+.rows div{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:var(--t3)}.rows b{white-space:nowrap;font-weight:700}
+.sheet .note{font-size:var(--t4)}
+.phone{font-size:clamp(42px,7vw,72px);font-weight:800;letter-spacing:-.02em;line-height:1.1;color:var(--gold3);margin:6px 0 0;white-space:nowrap}
+/* the building screens share the same scale */
+#floorCard .f,.panel .f,.stats span,.panel .pr span{font-size:var(--t4)!important;font-weight:600}
+#floorCard .f{color:var(--gold3)}
+#floorCard h3{font-size:var(--t2);font-weight:800;margin:2px 0 14px}
+#floorCard{width:280px}
+#floorCard button{min-height:54px;font:700 var(--t3) Manrope,sans-serif}#floorCard button span{font-weight:600}
+.panel{width:min(370px,92vw);top:calc(50% + 40px);max-height:calc(100% - 128px)}
+.panel h2{font-size:clamp(30px,3vw,36px);font-weight:800}
+.stats b span{font-size:inherit!important;font-weight:inherit}
+.stats b,.panel .pr b{font-size:26px;font-weight:800;color:var(--gold3)}
+#roomList button{font:700 var(--t3) Manrope,sans-serif!important;min-height:48px}
+.panel .btn{font-size:var(--t4);min-height:48px}
+.crumb,.back,#roomTabs button{font-size:var(--t4);font-weight:700}
+#roomTabs button{min-height:46px}.back{min-height:44px}
+#rail button{font-size:15px;font-weight:700}
+.nav a{font-size:var(--t4);font-weight:600;padding:10px 11px;white-space:nowrap}.nav a.m{display:none}
+.top .btn{font-size:var(--t4)}
+@media(max-width:1180px){.nav{display:none;position:fixed;left:12px;right:12px;top:76px;flex-direction:column;padding:10px;border-radius:26px}.nav.open{display:flex}.nav a,.nav a.m{display:block;font-size:20px;font-weight:700;padding:12px 16px}.nav a[aria-current=true]{color:var(--gold3)}.nav a[aria-current=true]::after{display:none}.menu.gl{display:inline-grid;place-items:center;margin-left:auto}.top .btn{display:none}}
+@media(min-width:861px) and (max-width:1180px){.nav.gl{left:auto;width:340px;background:var(--gl-bg),var(--gl-tint)!important;border:1px solid var(--gl-line)!important;-webkit-backdrop-filter:var(--gl-blur)!important;backdrop-filter:var(--gl-blur)!important}}
+@media(max-width:760px){.two,.grid2,.grid3{grid-template-columns:1fr}.geo canvas{aspect-ratio:1.3}.gc{padding:18px}.planimg{padding:8px}.home.gc{padding:0 18px 0 14px}.tabs.gc{padding:5px}.geo.gc{padding:0}.gal figure.gc{padding:8px 8px 16px}.sheet .actions .btn{flex:1 1 100%}.tabs{display:flex}.tabs button{flex:1;padding:0 8px}.crumb{bottom:80px}#floorCard{width:auto}.panel{top:auto;max-height:56%;display:grid;grid-template-columns:1fr auto;align-items:baseline;padding:16px}.panel>*{grid-column:1/-1}.panel h2{grid-column:1;grid-row:2;margin:0}.panel .pr{grid-column:2;grid-row:2;margin:0}.panel .pr span{display:none}.stats{grid-template-columns:auto auto;justify-content:space-between;margin:10px 0 12px}.panel .actions .btn{flex:1 1 100%}#roomList{margin-bottom:12px}#roomList button{min-height:44px!important;font-size:var(--t4)!important;padding:0 14px}}
+</style>
+<style>
+.lite .gl,.lite .top.gl::after,.lite #frost,.lite .btn.ghost{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.lite .gl{--gl-tint:rgba(24,50,43,.84)!important}.lite #frost{background:linear-gradient(160deg,rgba(18,52,45,.95),rgba(9,26,22,.97))}
+.lite .sheen::after,.lite .gc::before{animation:none}
+.planimg .hold{position:relative}
+.spot{position:absolute;translate:-50% -50%;width:12%;min-width:38px;aspect-ratio:1.35;border-radius:999px;border:2px solid rgba(23,48,42,.38);background:rgba(255,255,255,.18);cursor:pointer;transition:background .25s,border-color .25s,scale .35s var(--spring)}
+.spot:hover,.spot:focus-visible{background:rgba(240,213,155,.5);border-color:#9b7433;scale:1.08}.spot:active{scale:.95}
+@media(max-width:760px){#roomList{max-height:134px;overflow-y:auto;overscroll-behavior:contain;-webkit-mask:linear-gradient(#000 82%,transparent);mask:linear-gradient(#000 82%,transparent);padding-bottom:16px!important}}
+@media(min-width:761px){.panel.gl{display:flex;flex-direction:column;overflow:hidden}.panel>*{flex:none}#roomList{flex:1 1 auto!important;min-height:120px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-right:6px}#roomList button{min-height:42px!important}.crumb{bottom:82px!important}}
+</style>
+<div id="frost"></div>
+<section class="sheet" id="plans" tabindex="-1" aria-label="План"><div class="wrap">
+  <button type="button" class="home gc r" data-home><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3L5 8l5 5"/></svg>Барилга</button>
+  <h2 class="t r">План</h2>
+  <div class="tabs gc r" style="--i:1" id="ptabs"></div>
+  <div class="two" id="plan"></div>
+</div></section>
+
+<section class="sheet" id="location" tabindex="-1" aria-label="Байршил"><div class="wrap">
+  <button type="button" class="home gc r" data-home><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3L5 8l5 5"/></svg>Барилга</button>
+  <h2 class="t r">Байршил</h2>
+  <div class="gc geo r" style="--i:1"><canvas id="cv"></canvas></div>
+  <div class="gc geocap r" style="--i:2">
+    <div class="steps" id="steps"></div>
+    <div id="capBox" aria-live="polite"><h3 id="capT">Хан-Уул, 23-р хороо</h3><p id="capP">Хотын шинэ захиргааны урд</p></div>
+    <button type="button" class="next" id="nextCap" aria-label="Дараагийнх"><svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3l5 5-5 5"/></svg></button>
+  </div>
+</div></section>
+
+<section class="sheet" id="showunit" tabindex="-1" aria-label="Загварын байр"><div class="wrap">
+  <button type="button" class="home gc r" data-home><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3L5 8l5 5"/></svg>Барилга</button>
+  <h2 class="t r">Загварын байр</h2>
+  <div class="gc r" style="--i:1">
+    <video class="media" style="aspect-ratio:1120/518" src="img/living.mp4" muted loop playsinline preload="metadata" poster="img/in_47.webp" aria-label="Загварын байрны зочны өрөө"></video>
+    <h3>Загварын байр бэлэн</h3><p>Борлуулалтын төвд ирж өөрийн биеэр үзээрэй.</p>
+    <div class="actions"><a class="btn" href="#contact">Үзлэгт бүртгүүлэх</a></div>
+  </div>
+  <div class="gal r" style="--i:2" id="gal"></div>
+</div></section>
+
+<section class="sheet" id="quality" tabindex="-1" aria-label="Чанар"><div class="wrap">
+  <button type="button" class="home gc r" data-home><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3L5 8l5 5"/></svg>Барилга</button>
+  <h2 class="t r">Чанар</h2>
+  <div class="grid2" id="qlist"></div>
+  <div class="grid3"><div class="gc r" style="--i:5"><h3>Давхартаа 4 айл</h3><p>Нам гүм, хувийн орон зай</p></div><div class="gc r" style="--i:5"><h3>10 га · 25 блок</h3><p>Цогцолбор хотхон</p></div><div class="gc r" style="--i:5"><h3>Цутгалт дууссан</h3><p>Эхний 4 блок 2027 оны IV улиралд ашиглалтад орно</p></div></div>
+</div></section>
+
+<section class="sheet" id="price" tabindex="-1" aria-label="Үнэ"><div class="wrap">
+  <button type="button" class="home gc r" data-home><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3L5 8l5 5"/></svg>Барилга</button>
+  <h2 class="t r">Үнэ</h2>
+  <div class="two">
+    <div class="gc r" style="--i:1">
+      <label for="unit">Байр</label>
+      <select id="unit"><option value="57.80">2 өрөө · 57,80 м²</option><option value="57.91" selected>2 өрөө · 57,91 м²</option><option value="57.92">2 өрөө · 57,92 м²</option><option value="78.37">3 өрөө · 78,37 м²</option><option value="87.11">3 өрөө · 87,11 м²</option></select>
+      <div class="fl">Төлбөрийн нөхцөл</div>
+      <div class="opts" id="opts"></div>
+      <div id="monthsWrap"><label for="months">Лизингийн хугацаа: <b id="mLbl">24</b> сар</label><input type="range" id="months" min="12" max="36" step="6" value="24"></div>
+    </div>
+    <div class="gc r" style="--i:2" aria-live="polite">
+      <div class="fl" style="margin:0">Нийт үнэ</div>
+      <div class="big" id="total">—</div>
+      <div class="rows" id="rows"></div>
+      <p class="note" id="cnote"></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sheet" id="contact" tabindex="-1" aria-label="Холбоо барих"><div class="wrap">
+  <button type="button" class="home gc r" data-home><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3L5 8l5 5"/></svg>Барилга</button>
+  <h2 class="t r">Холбоо барих</h2>
+  <div class="gc r" style="--i:1">
+    <h3>Тэнгис · RE/MAX</h3>
+    <div class="phone">8903-8203</div>
+    <div class="actions">
+      <a class="btn" href="tel:89038203">Залгах</a>
+      <a class="btn ghost" id="sms" href="sms:89038203">Мессеж бичих</a>
+      <button class="btn ghost" type="button" id="copy">Дугаар хуулах</button>
+    </div>
+    <p class="note" id="copied" role="status"></p>
+  </div>
+</div></section>
+
+<script>
+{
+/* header + mobile menu */
+const top=document.getElementById('top'),nav=document.getElementById('nav'),menuBtn=document.getElementById('menuBtn'),appEl=document.getElementById('app');
+menuBtn.addEventListener('click',()=>{const o=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o)});
+const closeMenu=()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded',false)};
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('#top'))closeMenu()});
+const sheets=[...document.querySelectorAll('.sheet')];let openId=null;const onOpen={};
+function show(id,push=true){const el=id&&document.getElementById(id);openId=el&&el.classList.contains('sheet')?id:null;closeMenu();
+ sheets.forEach(s=>{const on=s.id===openId;if(on&&!s.classList.contains('on'))s.scrollTop=0;s.classList.toggle('on',on);s.querySelectorAll('video').forEach(v=>on?v.play().catch(()=>{}):v.pause())});
+ document.body.classList.toggle('sheet-on',!!openId);appEl.inert=!!openId;
+ nav.querySelectorAll('a').forEach(a=>a.setAttribute('aria-current',openId?a.getAttribute('href')==='#'+openId:a.hasAttribute('data-home')));
+ if(window.gerda3d&&gerda3d.pause)gerda3d.pause(!!openId);
+ if(openId){el.focus({preventScroll:true});onOpen[openId]&&onOpen[openId]()}
+ if(push)try{history.pushState({s:openId},'')}catch(_){}}
+try{history.replaceState({s:null},'')}catch(_){}
+addEventListener('popstate',e=>show(e.state&&e.state.s,false));
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"],[data-home]');if(!a)return;e.preventDefault();const id=a.hasAttribute('data-home')?null:a.getAttribute('href').slice(1);
+ if(!id||id==='app')show(null);else show(id);if((a.hasAttribute('data-home')||a.classList.contains('logo'))&&window.gerda3d&&gerda3d.home)gerda3d.home();if((a.hasAttribute('data-home')||a.classList.contains('logo'))&&window.gerda3d&&gerda3d.state()!=='tower'&&!a.closest('.sheet'))gerda3d.leaveToTower()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&openId){e.stopImmediatePropagation();show(null)}},true);
+
+/* location: drone footage played between captions */
+const N=105, cv=document.getElementById('cv'), ctx=cv.getContext('2d'), geo=cv.parentElement;
+const imgs=new Array(N), ok=new Array(N).fill(false);
+const src=i=>'seq/'+String(i+1).padStart(3,'0')+'.webp';
+let loaded=0, cur=-1, want=0, started=false;
+const order=[];for(const st of [16,8,4,2,1])for(let i=0;i<N;i+=st)if(!order.includes(i))order.push(i);
+function loadNext(q){if(!q.length)return;const i=q.shift();const im=new Image();im.decoding='async';im.onload=()=>{ok[i]=true;loaded++;if(cur<0||Math.abs(i-want)<Math.abs(cur-want))draw();loadNext(q)};im.onerror=()=>loadNext(q);im.src=src(i);imgs[i]=im}
+onOpen.location=()=>{if(!started){started=true;const q=order.slice();for(let k=0;k<4;k++)loadNext(q)}};
+function nearest(t){for(let d=0;d<N;d++){if(ok[t-d])return t-d;if(ok[t+d])return t+d}return -1}
+function size(){const r=Math.min(2,Math.max(1.5,devicePixelRatio));cv.width=Math.round(cv.clientWidth*r);cv.height=Math.round(cv.clientHeight*r);cur=-1;draw()}
+function draw(){const i=nearest(want);if(i<0)return;cur=i;const im=imgs[i],W=cv.width,H=cv.height;
+  ctx.fillStyle='#0c1b17';ctx.fillRect(0,0,W,H);
+  const s=Math.max(W/im.width,H/im.height),w=im.width*s,h=im.height*s;ctx.drawImage(im,(W-w)/2,(H-h)/2,w,h)}
+const caps=[[0,'Хан-Уул, 23-р хороо','Хотын шинэ захиргааны урд'],[28,'Шинэ захиргаанаас 1300 м','Нийслэлийн шинэ төвийн хажууд'],[50,'10 га · 25 блок','Өргөн уудам цогцолбор хотхон'],[72,'Богд хан уулын бэлд','Imperial, Tomyo, 63-р сургууль, Хүлэг сургууль ойрхон'],[104,'Шинэ замтай','Бүрэн дэд бүтэцтэй бүс']];
+const capBox=document.getElementById('capBox'),cT=document.getElementById('capT'),cP=document.getElementById('capP'),steps=document.getElementById('steps');
+steps.innerHTML=caps.map(c=>`<button type="button" aria-label="${c[1]}"><i></i></button>`).join('');
+let ci=0,raf=0;const mark=()=>[...steps.children].forEach((b,k)=>b.setAttribute('aria-current',k===ci));mark();
+function goCap(n){if(n===ci)return;ci=n;mark();capBox.classList.add('swap');setTimeout(()=>{cT.textContent=caps[n][1];cP.textContent=caps[n][2];capBox.classList.remove('swap')},250);
+ cancelAnimationFrame(raf);const a=want,b=caps[n][0],t0=performance.now(),d=Math.min(2600,500+Math.abs(b-a)*55);
+ const step=t=>{const u=Math.min(1,(t-t0)/d),e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;want=Math.round(a+(b-a)*e);if(nearest(want)!==cur)draw();if(u<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
+[...steps.children].forEach((b,k)=>b.addEventListener('click',()=>goCap(k)));
+document.getElementById('nextCap').addEventListener('click',()=>goCap((ci+1)%caps.length));
+new ResizeObserver(size).observe(cv);
+
+/* show unit gallery */
+const gal=[['in_37','Коридор ба хувцасны өрөө'],['in_41','Мастер унтлагын өрөө'],['in_44','Тавиур, гэрэлтүүлэг'],['in_47','Зочны өрөө ба хоолны хэсэг'],['in_50','Гал тогооны гэрэлтүүлэг'],['in_53','Цонхны дэргэдэх ажлын булан']];
+document.getElementById('gal').innerHTML=gal.map(x=>`<figure class="gc"><img src="img/${x[0]}.webp" alt="" loading="lazy"><figcaption>${x[1]}</figcaption></figure>`).join('');
+
+/* plans */
+const plans=[
+ {k:'2 өрөө',a:57.91,img:'plan_2r_hd',w:2080,h:2080,rows:[['A01','Үүдний хэсэг',3.51],['A02','Зочны өрөө, гал тогоо',32.29],['A03','Унтлагын өрөө',15.00],['A04','Ариун цэврийн өрөө',4.74],['A05','Тагт',2.37]]},
+ {k:'3 өрөө',a:78.37,img:'plan_3r_hd',w:2528,h:2256,rows:[['C01','Үүдний хэсэг',3.00],['C02','Коридор',7.74],['C03','Зочны өрөө, гал тогоо',25.90],['C04','Унтлагын өрөө',10.99],['C05','Мастер унтлагын өрөө',15.71],['C06','Хувцасны өрөө',3.24],['C07','Мастер ариун цэврийн өрөө',3.95],['C08','Ариун цэврийн өрөө',3.11],['C09','Угаалгын машины өрөө',1.10],['C10','Тагт',2.34],['C11','Тагт',1.27]]}];
+const fmt=v=>v.toFixed(2).replace('.',','),tabs=document.getElementById('ptabs'),plan=document.getElementById('plan');
+/* tap a code on the plan to walk into that room */
+const PK=['p2','p3'],PO=[[300,400,1040,1040],[310,400,1020,910]];
+const hot=i=>!window.gerda3d?'':gerda3d.spots(PK[i]).map(s=>`<button type="button" class="spot" data-spot="${s[0]}" aria-label="${s[1]} үзэх" style="left:${(s[2]-PO[i][0])/PO[i][2]*100}%;top:${(s[3]-PO[i][1])/PO[i][3]*100}%"></button>`).join('');
+let pi=0;onOpen.plans=()=>{if(!plan.querySelector('.spot'))showPlan(pi)};
+function showPlan(i){pi=i;const p=plans[i];tabs.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-current',k===i));
+ plan.innerHTML=`<div class="gc planimg r" style="--i:2"><img src="img/${p.img}.webp" width="${p.w}" height="${p.h}" alt="${p.k}, ${fmt(p.a)} м² байрны план"></div>`.replace('<img','<div class="hold"><img').replace('</div>',hot(i)+'</div></div>')+`<div class="gc r" style="--i:3"><h3>${p.k} · <span class="gold">${fmt(p.a)} м²</span></h3><table>${p.rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${fmt(r[2])} м²</td></tr>`).join('')}</table><div class="actions"><a class="btn" href="#price">Төлбөрөө тооцоолох</a></div></div>`}
+plan.addEventListener('click',e=>{const b=e.target.closest('.spot');if(b&&window.gerda3d){show(null);gerda3d.enter(PK[pi],b.dataset.spot)}});
+tabs.innerHTML=plans.map(p=>`<button type="button">${p.k} · ${fmt(p.a)} м²</button>`).join('');
+tabs.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>showPlan(i)));showPlan(0);
+
+/* quality */
+const feats=[['ft_glass','3 давхар шилтэй цонх','Дулаан алдагдлыг бууруулна. UV хамгаалалттай бүрхүүл нь тавилга, паркетан шалыг өнгө гандахаас хамгаална.'],['ft_insul','150 мм базальт дулаалга','Чулуун хөвөн дулаалгатай, бүрэн цутгамал хийцлэлтэй барилга.'],['ft_facade','Металл фасад','Цаг агаарын нөлөөнд тэсвэртэй, өнгөө удаан хадгална.'],['ft_lock','Айл бүрт ухаалаг цоож','7 аргаар онгойдог, апп-аар удирдана. Гэртээ байхгүй үед ч алсаас онгойлгоно.']];
+document.getElementById('qlist').innerHTML=feats.map((f,i)=>`<div class="gc r" style="--i:${i+1}"><img class="media" style="aspect-ratio:16/10" src="img/${f[0]}.webp" alt="" loading="lazy"><h3>${f[1]}</h3><p>${f[2]}</p></div>`).join('');
+
+/* price calculator */
+const opts=[{t:'100% бэлнээр',p:4.15,dp:1},{t:'50% урьдчилгаа + 12–36 сарын лизинг',p:4.35,dp:.5,m:1},{t:'30% урьдчилгаа + 12–36 сарын лизинг',p:4.45,dp:.3,m:1},{t:'50% урьдчилгаа + үлдэгдэл нь ашиглалтад орох үед банкны зээлээр',p:null,dp:.5}];
+const oEl=document.getElementById('opts');oEl.innerHTML=opts.map((o,i)=>`<label><input type="radio" name="pay" value="${i}" ${i===1?'checked':''}><span>${o.t}${o.p?`<b>${String(o.p).replace('.',',')} сая₮/м²</b>`:''}</span></label>`).join('');
+const unit=document.getElementById('unit'),months=document.getElementById('months'),mLbl=document.getElementById('mLbl'),mW=document.getElementById('monthsWrap');
+const tot=document.getElementById('total'),rows=document.getElementById('rows'),cnote=document.getElementById('cnote');
+const sa=v=>v.toFixed(1).replace('.',',')+' сая₮', row=(a,b)=>`<div><span>${a}</span><b>${b}</b></div>`;
+function calc(){const a=+unit.value,o=opts[+document.querySelector('input[name=pay]:checked').value],m=+months.value;mLbl.textContent=m;mW.style.display=o.m?'':'none';
+ if(!o.p){tot.textContent='Тодруулна уу';rows.innerHTML=row('Талбай',fmt(a)+' м²')+row('Урьдчилгаа','Нийт үнийн 50%')+row('Үлдэгдэл','Банкны зээлээр');cnote.textContent='Энэ нөхцөлийн м² үнийг зөвлөхөөс лавлана уу.';return}
+ const T=a*o.p,D=T*o.dp;tot.textContent=sa(T);
+ rows.innerHTML=row('Талбай',fmt(a)+' м²')+row('1 м² үнэ',String(o.p).replace('.',',')+' сая₮')+(o.m?row('Урьдчилгаа '+Math.round(o.dp*100)+'%',sa(D))+row('Үлдэгдэл',sa(T-D))+row('Сард төлөх',((T-D)/m).toFixed(2).replace('.',',')+' сая₮'):'');
+ cnote.textContent=''}
+[unit,months].forEach(e=>e.addEventListener('input',calc));oEl.addEventListener('change',calc);calc();
+
+/* contact */
+const copied=document.getElementById('copied');
+document.getElementById('copy').addEventListener('click',()=>{navigator.clipboard.writeText('89038203').then(()=>copied.textContent='Дугаар хуулагдлаа',()=>copied.textContent='Дугаар: 8903-8203')});
+document.getElementById('sms').href='sms:89038203?&body='+encodeURIComponent('Сайн байна уу, Gerda Residence A7 блокийн байрны талаар мэдээлэл авмаар байна.');
+}
+</script>
+<script src="three.min.js"></script>
+<script src="gerda3d.js"></script>
+<script>
+/* glass: pointer-follow light + sliding selection pill */
+(()=>{const set=(e)=>{const el=e.target.closest&&e.target.closest('.gl');if(!el)return;const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')};
+ addEventListener('pointermove',set,{passive:true});addEventListener('pointerdown',set,{passive:true});
+ function pill(box,vertical){if(!box)return;let p=box.querySelector(':scope>.pill');if(!p){p=document.createElement('span');p.className='pill';box.prepend(p)}
+  const upd=()=>{const b=box.querySelector('button[aria-current=true]');if(!b){box.classList.remove('has-pill');return}p.style.width=b.offsetWidth+'px';p.style.height=b.offsetHeight+'px';p.style.transform=`translate(${b.offsetLeft}px,${b.offsetTop}px)`;box.classList.add('has-pill');if(!vertical&&box.scrollWidth>box.clientWidth)b.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})};
+  new MutationObserver(()=>{if(!box.querySelector(':scope>.pill'))box.prepend(p);requestAnimationFrame(upd)}).observe(box,{subtree:true,childList:true,attributes:true,attributeFilter:['aria-current']});addEventListener('resize',upd);upd()}
+ pill(document.getElementById('roomTabs'));pill(document.getElementById('ptabs'));pill(document.getElementById('rail'),true);
+})();
+</script>
+
+<script>
+/* day to night slider: relative drag like the iPhone volume control, with a soft stretch past the ends */
+(()=>{const el=document.getElementById('tod');if(!el)return;const cut=document.getElementById('todCut'),disc=document.getElementById('todDisc'),rays=document.getElementById('todRays');let v=.8,d=null;const hr=()=>{const h=3.4+v*19.6,m=Math.round(h*12)*5;return String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
+ const paint=()=>{const h=3.4+v*19.6,up=Math.min((h-4.9)/.8,(20.9-h)/.8),m=Math.max(0,Math.min(1,1-up));el.style.setProperty('--v',v);el.style.setProperty('--on',Math.max(0,Math.min(1,(v-.14)/.12)));disc.setAttribute('r',6+m*4);cut.setAttribute('cx',30-m*9);cut.setAttribute('cy',4+m*7);rays.style.opacity=1-m;rays.style.transform=`scale(${.6+.4*(1-m)}) rotate(${v*180}deg)`;
+  el.setAttribute('aria-valuenow',Math.round(v*100));el.setAttribute('aria-valuetext',hr());};
+ const set=x=>{v=Math.max(0,Math.min(1,x));paint();if(window.gerda3d&&gerda3d.tod)gerda3d.tod(v)};
+ const end=()=>{d=null;el.classList.remove('drag');el.style.setProperty('--sx',1);el.style.setProperty('--sy',1)};
+ el.addEventListener('pointerdown',e=>{e.stopPropagation();e.preventDefault();el.setPointerCapture(e.pointerId);const hz=el.offsetWidth>el.offsetHeight;d={hz,p:hz?e.clientX:-e.clientY,v,h:hz?el.offsetWidth:el.offsetHeight};el.classList.add('drag')});
+ el.addEventListener('pointermove',e=>{if(!d)return;const raw=d.v+((d.hz?e.clientX:-e.clientY)-d.p)/d.h,o=raw>1?raw-1:raw<0?-raw:0,k=Math.min(.09,o*.16);el.style.setProperty(d.hz?'--sx':'--sy',1+k);el.style.setProperty(d.hz?'--sy':'--sx',1-k*.5);set(raw)});
+ el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);
+ el.addEventListener('keydown',e=>{const s={ArrowUp:.08,ArrowRight:.08,ArrowDown:-.08,ArrowLeft:-.08}[e.key];if(s){e.preventDefault();set(v+s)}else if(e.key==='Home'||e.key==='End'){e.preventDefault();set(e.key==='Home'?0:1)}});
+ const app=document.getElementById('app'),lay=()=>{const s=app.dataset.state;if(s!=='moving'){el.classList.toggle('h',s==='tower');el.setAttribute('aria-orientation',s==='tower'&&innerWidth>760?'horizontal':'vertical')}};new MutationObserver(lay).observe(app,{attributes:true,attributeFilter:['data-state']});addEventListener('resize',lay);lay();
+ addEventListener('gerda-tod',e=>{v=e.detail;paint()});paint()})();
+</script>
+</body>
+</html>
